@@ -1,5 +1,5 @@
 
-// By Implenting C program To print Alphabets in Caps and small using while loop within Function 
+// By Implementing C program To print Alphabets in Caps and small using while loop within Function 
 
 #include<stdio.h>
 void alphabets()
